@@ -1,237 +1,196 @@
-<!--
-  GitHub Profile README
-  Repository: https://github.com/[YOUR_USERNAME]/[YOUR_USERNAME]
-  Theme: Pink / Minimal / Modern
--->
 
-<!-- ==================== BANNER ==================== -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20profile&fontSize=40&fontColor=ffffff&fontAlignY=38&animation=fadeIn">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:F8BBD0,100:EF93C4&height=220&section=header&text=Welcome%20to%20my%20profile&fontSize=40&fontColor=ffffff&fontAlignY=38&animation=fadeIn">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20profile&fontSize=40&fontColor=ffffff&fontAlignY=38&animation=fadeIn" alt="Profile banner">
-</picture>
+\<!-- ================= HEADER ================= -->
 
-<!-- ==================== INTRO ==================== -->
+\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="[https://capsule-render.vercel.app/api?type=waving&color=0\:EF93C4,50\:F8BBD0,100\:FF69B4&height=220&section=header&text=Welcome%20to%20my%20profile&fontSize=40&fontColor=ffffff&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0\:EF93C4,50\:F8BBD0,100\:FF69B4\&height=220\&section=header\&text=Welcome%20to%20my%20profile\&fontSize=40\&fontColor=ffffff\&animation=fadeIn)">   \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0\:EF93C4,50\:F8BBD0,100\:FF69B4&height=220&section=header&text=Welcome%20to%20my%20profile&fontSize=40&fontColor=ffffff&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0\:EF93C4,50\:F8BBD0,100\:FF69B4\&height=220\&section=header\&text=Welcome%20to%20my%20profile\&fontSize=40\&fontColor=ffffff\&animation=fadeIn)" alt="Header"> \</picture>
+
+\<div align="center">
+
+# Hey there, I'm Prakalya K 👋
+
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Software+Developer+%F0%9F%92%BB;Full+Stack+Developer+%F0%9F%8C%B8;Open+Source+Contributor+%E2%9C%A8;DSA+Enthusiast+%F0%9F%9A%80;Building+Things+That+Matter](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&duration=3000\&pause=1000\&color=EF93C4\&center=true\&vCenter=true\&width=650\&lines=Software+Developer+%F0%9F%92%BB;Full+Stack+Developer+%F0%9F%8C%B8;Open+Source+Contributor+%E2%9C%A8;DSA+Enthusiast+%F0%9F%9A%80;Building+Things+That+Matter)" alt="Typing SVG">
+
+\<br>
+
+
+\
+
+
+\<br>
+
+*"Learning deeply. Building consistently. Growing every day."*
+
+🌐 **Portfolio:** [prakalya.cv](https://prakalya.cv)
+
+\</div>
+
+---
+
+## 🌸 About Me
+
+\<table>
+\<tr>
+\<td width="65%" valign="middle">
+
+I'm **Prakalya**, an Information Technology undergraduate passionate about software development, problem-solving, and building practical applications.
+
+- 🎓 B.Tech Information Technology at **Sri Krishna College of Engineering and Technology (SKCET)**.
+- 📈 Current CGPA: **9.1**
+- 💻 Interested in Full Stack Development and Software Engineering.
+- 🧠 Practising Data Structures and Algorithms using C++.
+- 🌐 Exploring the PERN stack and backend engineering.
+- 🌱 Learning system fundamentals, databases, and scalable application development.
+- 🌍 **NSoC 2026 Contributor**.
+- 🚀 Interested in open-source development, hackathons, and real-world engineering challenges.
+- 🎯 Constantly working towards becoming a stronger software engineer.
+
+\</td>
+\<td width="35%" align="center" valign="middle">
+
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=PrakalyaK&layout=compact&theme=omni&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=PrakalyaK\&layout=compact\&theme=omni\&hide_border=true)" width="100%" alt="Top Languages">
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## 🛠️ Tech Stack
+
+\<div align="center">
+
+**Programming Languages**
+
+\<img src="[https://skillicons.dev/icons?i=cpp,c,java,python,js,ts](https://skillicons.dev/icons?i=cpp,c,java,python,js,ts)" alt="Languages">
+
+**Frontend Development**
+
+\<img src="[https://skillicons.dev/icons?i=html,css,react,vite,tailwind](https://skillicons.dev/icons?i=html,css,react,vite,tailwind)" alt="Frontend">
+
+**Backend & Database**
+
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,redis](https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,redis)" alt="Backend">
+
+**Tools & Platforms**
+
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux,vercel](https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux,vercel)" alt="Tools">
+
+\</div>
+
+---
+
+## 🚀 Featured Projects
+
+\<div align="center">
+
+\<a href="[https://github.com/PrakalyaK/DSA_Studio](https://github.com/PrakalyaK/DSA_Studio)">
+\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=PrakalyaK&repo=DSA_Studio&theme=omni&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=PrakalyaK\&repo=DSA_Studio\&theme=omni\&hide_border=true)" alt="DSA Studio">
+\</a>
+
+\</div>
+
+### Other Projects
+
+- **ElderCare Connect** – A hackathon project focused on improving elderly care through technology.
+- **AI Health Supply Chain Hub** – An AI-powered healthcare supply chain solution.
+- **UniServ** – A platform built with React Native, Node.js, PostgreSQL and PostGIS.
+- **PERN RBAC Starter** – A learning project exploring authentication, authorization and role-based access control.
+
+---
+
+🧩 Problem Solving
 
 <div align="center">
 
-# Hey there, I'm [YOUR_NAME] 👋
+<a href="https://leetcode.com/u/PrakalyaK/">   <img src="https://img.shields.io/badge/LeetCode-Visit%20My%20Profile-FF69B4?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"> </a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Software+Developer+%F0%9F%92%BB;Full+Stack+Developer+%F0%9F%8C%B8;Open+Source+Contributor+%E2%9C%A8;Always+Learning+and+Building+%F0%9F%9A%80" alt="Typing SVG">
-
-<br>
-
-[![GitHub followers](https://img.shields.io/github/followers/[YOUR_USERNAME]?label=Followers&style=for-the-badge&color=EF93C4&labelColor=1A1B27)](https://github.com/[YOUR_USERNAME]?tab=followers)
-[![GitHub stars](https://img.shields.io/github/stars/[YOUR_USERNAME]?label=Stars&style=for-the-badge&color=F8BBD0&labelColor=1A1B27)](https://github.com/[YOUR_USERNAME])
-![Profile Views](https://komarev.com/ghpvc/?username=[YOUR_USERNAME]&label=Profile%20Views&color=FF69B4&style=for-the-badge)
+<a href="https://github.com/PrakalyaK">   <img src="https://img.shields.io/badge/Language-C%2B%2B-EF93C4?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"> </a>
 
 <br><br>
 
-*"Turning ideas into code, one commit at a time."*
+Focused on strengthening problem-solving skills through consistent practice of Data Structures and Algorithms using C++.
 
 </div>
 
 ---
 
-<!-- ==================== ABOUT ME ==================== -->
+## 📊 GitHub Statistics
 
-<h2 align="center">🌸 About Me</h2>
+\<div align="center">
 
-<table>
-<tr>
-<td width="65%" valign="middle">
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=PrakalyaK&show_icons=true&theme=omni&hide_border=true&title_color=EF93C4&icon_color=FF69B4](https://github-readme-stats.vercel.app/api?username=PrakalyaK\&show_icons=true\&theme=omni\&hide_border=true\&title_color=EF93C4\&icon_color=FF69B4)">
 
-### Hey! Nice to meet you!
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=PrakalyaK&layout=compact&theme=omni&hide_border=true&title_color=EF93C4](https://github-readme-stats.vercel.app/api/top-langs/?username=PrakalyaK\&layout=compact\&theme=omni\&hide_border=true\&title_color=EF93C4)">
 
-I'm **[YOUR_NAME]**, a passionate **[YOUR_ROLE]** from **[YOUR_LOCATION]**.
+\<br>\<br>
 
-- 🎓 Currently pursuing **[YOUR_DEGREE]** at **[YOUR_COLLEGE]**.
-- 💻 Interested in **[YOUR_INTERESTS]**.
-- 🌱 Currently learning **[CURRENTLY_LEARNING]**.
-- 🚀 Working on **[CURRENT_PROJECT]**.
-- 🌍 Interested in Open Source and collaborative development.
-- 🎯 Goal: Build meaningful products and solve real-world problems.
-- 💬 Ask me about **[YOUR_SKILLS]**.
-- ⚡ Fun fact: [YOUR_FUN_FACT].
+\<img width="75%" src="[https://streak-stats.demolab.com?user=PrakalyaK&theme=omni&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0](https://streak-stats.demolab.com?user=PrakalyaK\&theme=omni\&hide_border=true\&ring=FF69B4\&fire=EF93C4\&currStreakLabel=F8BBD0)">
 
-</td>
+\<br>\<br>
 
-<td width="35%" align="center" valign="middle">
+\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=PrakalyaK&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&custom_title=Contribution%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=PrakalyaK\&bg_color=0D1117\&color=F8BBD0\&line=EF93C4\&point=FF69B4\&area=true\&hide_border=true\&custom_title=Contribution%20Activity)">
 
-<img src="[YOUR_IMAGE_URL]" width="230" alt="About me illustration">
-
-</td>
-</tr>
-</table>
+\</div>
 
 ---
 
-<!-- ==================== TECH STACK ==================== -->
+## 🐍 Contribution Snake
 
-<h2 align="center">🛠️ Tech Stack & Tools</h2>
+\<div align="center">
 
-<div align="center">
+\<img src="[https://raw.githubusercontent.com/PrakalyaK/PrakalyaK/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/PrakalyaK/PrakalyaK/output/github-contribution-grid-snake.svg)" alt="Contribution Snake">
 
-### Languages
+\</div>
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts&theme=light" alt="Programming Languages">
-
-### Frontend Development
-
-<img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind&theme=light" alt="Frontend Technologies">
-
-### Backend Development
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,spring,postgres,mongodb,redis&theme=light" alt="Backend Technologies">
-
-### Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux,vercel&theme=light" alt="Tools and Platforms">
-
-</div>
+\<!-- Create .github/workflows/snake.yml  name: Generate Contribution Snake  on:   schedule:     - cron: "0 0 \* \* \*"   workflow_dispatch()  permissions:   contents: write  jobs:   generate:     runs-on: ubuntu-latest     steps:       - name: Generate Snake         uses: Platane/snk\@v3         with:           github_user_name: PrakalyaK           outputs: |             dist/github-contribution-grid-snake.svg        - name: Deploy Snake         uses: crazy-max/ghaction-github-pages\@v4         with:           target_branch: output           build_dir: dist         env:           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }} -->
 
 ---
 
-<!-- ==================== FEATURED PROJECTS ==================== -->
+## 🤝 Open Source & Achievements
 
-<h2 align="center">🚀 Featured Projects</h2>
+\<div align="center">
 
-<div align="center">
+\<img src="[https://img.shields.io/badge/NSoC-2026%20Contributor-EF93C4?style=for-the-badge](https://img.shields.io/badge/NSoC-2026%20Contributor-EF93C4?style=for-the-badge)"> \<img src="[https://img.shields.io/badge/Open%20Source-Contributor-FF69B4?style=for-the-badge](https://img.shields.io/badge/Open%20Source-Contributor-FF69B4?style=for-the-badge)"> \<img src="[https://img.shields.io/badge/Hackathons-Participant-F8BBD0?style=for-the-badge](https://img.shields.io/badge/Hackathons-Participant-F8BBD0?style=for-the-badge)">
 
-<a href="https://github.com/[YOUR_USERNAME]/[PROJECT_1]">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=[YOUR_USERNAME]&repo=[PROJECT_1]&theme=omni&hide_border=true" alt="Project 1">
-</a>
+\</div>
 
-<a href="https://github.com/[YOUR_USERNAME]/[PROJECT_2]">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=[YOUR_USERNAME]&repo=[PROJECT_2]&theme=omni&hide_border=true" alt="Project 2">
-</a>
-
-<a href="https://github.com/[YOUR_USERNAME]/[PROJECT_3]">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=[YOUR_USERNAME]&repo=[PROJECT_3]&theme=omni&hide_border=true" alt="Project 3">
-</a>
-
-</div>
+- Contributed to **DSA Studio**, with a merged pull request.
+- Participated in collaborative hackathons and team-based development.
+- Building projects that combine software engineering and practical problem-solving.
 
 ---
 
-<!-- ==================== GITHUB STATISTICS ==================== -->
-
-<h2 align="center">📊 GitHub Statistics</h2>
+💌 Connect With Me
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=[YOUR_USERNAME]&show_icons=true&theme=omni&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=0D1117" alt="GitHub Stats">
+<a href="https://github.com/PrakalyaK">   <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"> </a>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_USERNAME]&layout=compact&theme=omni&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=0D1117" alt="Top Languages">
+<a href="https://www.linkedin.com/in/prakalya-k/">   <img src="https://img.shields.io/badge/LinkedIn-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"> </a>
+
+<a href="https://leetcode.com/u/PrakalyaK/">   <img src="https://img.shields.io/badge/LeetCode-FF69B4?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"> </a>
+
+<a href="https://instagram.com/prak__05">   <img src="https://img.shields.io/badge/Instagram-F8BBD0?style=for-the-badge&logo=instagram&logoColor=black" alt="Instagram"> </a>
+
+<a href="mailto:prakalyakr2020@gmail.com">   <img src="https://img.shields.io/badge/Email-EF93C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"> </a>
 
 <br><br>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=[YOUR_USERNAME]&theme=omni&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0" alt="GitHub Streak">
-
-<br><br>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=[YOUR_USERNAME]&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&area_color=EF93C4&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity Graph">
+🌸 Always happy to connect, collaborate, and learn together!
 
 </div>
 
 ---
 
-<!-- ==================== CONTRIBUTION SNAKE ==================== -->
+\<div align="center">
 
-<h2 align="center">🐍 Contribution Snake</h2>
+### Thanks for stopping by! 💗
 
-<div align="center">
+**Keep learning. Keep building. Keep growing.**
 
-<img src="https://raw.githubusercontent.com/[YOUR_USERNAME]/[YOUR_USERNAME]/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation">
+\</div>
 
-</div>
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0\:EF93C4,50\:F8BBD0,100\:FF69B4&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:EF93C4,50\:F8BBD0,100\:FF69B4\&height=120\&section=footer)" alt="Footer">
 
-<!--
-  Add this GitHub Action to:
-  .github/workflows/snake.yml
-
-  name: Generate Contribution Snake
-
-  on:
-    schedule:
-      - cron: "0 0 * * *"
-    workflow_dispatch:
-
-  permissions:
-    contents: write
-
-  jobs:
-    generate:
-      runs-on: ubuntu-latest
-      steps:
-        - name: Generate Snake
-          uses: Platane/snk@v3
-          with:
-            github_user_name: ${{ github.repository_owner }}
-            outputs: |
-              dist/github-contribution-grid-snake.svg
-              dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-        - name: Deploy Snake
-          uses: crazy-max/ghaction-github-pages@v4
-          with:
-            target_branch: output
-            build_dir: dist
-          env:
-            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
--->
-
----
-
-<!-- ==================== CONNECT ==================== -->
-
-<h2 align="center">💌 Let's Connect!</h2>
-
-<div align="center">
-
-I'm always open to interesting conversations, collaborations, and opportunities.
-
-<br>
-
-<a href="https://www.linkedin.com/in/[YOUR_LINKEDIN]">
-  <img src="https://img.shields.io/badge/LinkedIn-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-
-<a href="https://x.com/[YOUR_X_USERNAME]">
-  <img src="https://img.shields.io/badge/X-F8BBD0?style=for-the-badge&logo=x&logoColor=black" alt="X">
-</a>
-
-<a href="https://instagram.com/[YOUR_INSTAGRAM]">
-  <img src="https://img.shields.io/badge/Instagram-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-</a>
-
-<a href="https://www.tiktok.com/@[YOUR_TIKTOK]">
-  <img src="https://img.shields.io/badge/TikTok-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok">
-</a>
-
-<a href="https://www.youtube.com/@[YOUR_YOUTUBE]">
-  <img src="https://img.shields.io/badge/YouTube-F8BBD0?style=for-the-badge&logo=youtube&logoColor=black" alt="YouTube">
-</a>
-
-<a href="mailto:[YOUR_EMAIL]">
-  <img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-</a>
-
-<br><br>
-
-### ✨ Thanks for visiting my profile!
-
-⭐ If you like my work, consider giving my repositories a star!
-
-</div>
-
-<!-- ==================== FOOTER ==================== -->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:F8BBD0,100:EF93C4&height=120&section=footer">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:F8BBD0,100:EF93C4&height=120&section=footer" alt="Waving footer">
-</picture>
 
 
