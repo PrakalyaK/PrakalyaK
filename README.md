@@ -27,7 +27,7 @@
 
 *"Learning deeply. Building consistently. Growing every day."*
 
-🌐 **Portfolio:** [prakalya.cv](https://prakalya.cv)
+🌐 **Portfolio:** [prakalyak.cv](https://prakalyak.cv)
 
 </div>
 
